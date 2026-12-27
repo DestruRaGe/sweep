@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sweep
+Comment=Revo-style uninstaller & cleaner for Linux
+Exec=python3 /home/steva/Documents/LocalAI/sweep/sweep.py
+Icon=sweep
+Terminal=false
+Categories=System;
+StartupNotify=true
